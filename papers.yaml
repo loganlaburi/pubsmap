@@ -7,7 +7,7 @@ papers:
 
   # --- Childhood ---------------------------------------------------------------------------
 -   key: adhd-review-2025
-    title: "Efficacy of exercise interventions for executive function in children with ADHD: What is the current verdict?."
+    title: "Efficacy of exercise interventions for executive function in children with ADHD - What is the current verdict."
     authors: [Nicole E Logan, Michelle Lim]
     year: 2025
     status: published
@@ -16,14 +16,13 @@ papers:
     summary: Review of current literature on exercise for ADHD.
 
 -   key: esm-cmi-2025
-    title: "Benefits of After-School Sports: A Global Analysis of Pediatric Physical Health and Cognitive Function."
+    title: "Benefits of After-School Sports - A Global Analysis of Pediatric Physical Health and Cognitive Function."
     authors: [Michelle Lim, Janis Gaudreau, Nicole E Logan]
     year: 2025
     status: published
     venue: Exercise, Sport & Movement
     url: https://journals.lww.com/acsm-esm/fulltext/2025/01000/benefits_of_after_school_sports__a_global_analysis.2.aspx
     summary: When controlling for important demographic factors (age, sex, race/ethnicity, puberty, IQ, and socioeconomic status), children who participated in after-school sports and PA showed better results on several physical, cognitive, and mental health outcomes compared to their peers.
-
 
 
   # --- Adolescence ---------------------------------------------------------------------------
@@ -105,7 +104,7 @@ papers:
     summary: Examines how physical activity, sedentary behavior, and sleep impact mental health and body composition in menopause.
     
 -   key: whii-burnout-2025
-    title: "Midlife women’s stress and burnout: associations with health-related quality of life, physical activity, and physical function."
+    title: "Midlife women’s stress and burnout: associations with health related quality of life, physical activity, and physical function."
     authors: [Natalie Sabik, Nicole E Logan, Christie Ward-Ritacco]
     year: 2025
     status: published
