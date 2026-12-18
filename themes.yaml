@@ -12,6 +12,9 @@ themes:
   - name: Athlete Health
     color: '#c2563f'
     papers: [reds-screening-2026, lea-risk-2026]
+  - name: Older Adult Brain Health
+    color: '#E5A93B'
+    papers: [theracycle-pilot-2024]
 
 
              
