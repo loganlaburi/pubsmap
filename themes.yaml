@@ -17,18 +17,20 @@ layout: bubbles
 timeline: switch
 
 themes:
-  - name: Survey methods
+  - name: Childhood and Adolescent Cardiometabolic & Brain Health
     color: '#0b4f6c'
-    papers: [placeholder2026satisficing, placeholder2025weighting, placeholder2024nonresponse, placeholder2023list,
-             placeholder2021mode, placeholder2019attention, placeholder2017panel, placeholder2015social]
-  - name: Elections and turnout
+    papers: [2026metabolicrisk, 2026abcdcoda, 2026riclpm, 2026pubertygirls, 2026adhdchapter]
+  - name: Menopause Cardiometabolic & Brain Health
     color: '#5f8a3a'
-    papers: [placeholder2026mail, placeholder2025registration, placeholder2024polling, placeholder2022validated,
-             placeholder2020wait, placeholder2018reminders, placeholder2016local]
-  - name: Climate opinion
+    papers: [2026whiicoda, ]
+  - name: Athlete Health
     color: '#c2563f'
-    papers: [placeholder2026heat, placeholder2025carbon, placeholder2024weather, placeholder2023trust, placeholder2021local,
-             placeholder2019measuring]
+    papers: [2026REDsscreening, 2026LEArisk]
+  - name: Older Adult Brain Health
+    color: '#c2563f'
+    papers: []
+
+             
 
 # Links come from the words papers share. Fix them by hand where the words mislead (all optional).
 #
