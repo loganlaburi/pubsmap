@@ -5,7 +5,28 @@ intro: "Research on modifiable lifestyle behaviors, cardiometabolic health, and 
 
 papers:
 
-  # --- Childhood and Adolescent Cardiometabolic & Brain Health ---------------------------------------------------------------------------
+  # --- Childhood ---------------------------------------------------------------------------
+-   key: adhd-review-2025
+    title: "Efficacy of exercise interventions for executive function in children with ADHD: What is the current verdict?."
+    authors: [Nicole E Logan, Michelle Lim]
+    year: 2025
+    status: published
+    venue: Pediatric Research
+    url: https://www.nature.com/articles/s41390-025-04646-1
+    summary: Review of current literature on exercise for ADHD.
+
+-   key: esm-cmi-2025
+    title: "Benefits of After-School Sports: A Global Analysis of Pediatric Physical Health and Cognitive Function."
+    authors: [Michelle Lim, Janis Gaudreau, Nicole E Logan]
+    year: 2025
+    status: published
+    venue: Exercise, Sport & Movement
+    url: https://journals.lww.com/acsm-esm/fulltext/2025/01000/benefits_of_after_school_sports__a_global_analysis.2.aspx
+    summary: When controlling for important demographic factors (age, sex, race/ethnicity, puberty, IQ, and socioeconomic status), children who participated in after-school sports and PA showed better results on several physical, cognitive, and mental health outcomes compared to their peers.
+
+
+
+  # --- Adolescence ---------------------------------------------------------------------------
 -   key: metabolic-risk-2026
     title: "Metabolic Risk and Psychiatric Health during Early Adolescence."
     authors: [Nicole E Logan, William Lewis-de los Angeles]
@@ -50,9 +71,29 @@ papers:
     venue: Routledge
     url: https://www.taylorfrancis.com/books/edit/10.4324/9781003625179/handbook-physical-activity-cognitive-neuroscience-liye-zou-fabian-herold-liu-ji-aiguo-chen
     summary: Examines how physical activity helps ADHD symptoms and executive function. 
+
+-   key: PCEs-ACEs-diet
+    title: "Positive Childhood Experiences, Adverse Childhood Experiences, and Diet in Early Adolescents."
+    authors: [William Lewis-de los Angeles, Nicole E logan]
+    year: 2026
+    status: published
+    venue: Academic Pediatrics
+    url: https://www.academicpedsjnl.net/article/S1876-2859%2825%2900401-2/fulltext
+    summary: Examines interaction bteween ACEs, PCEs and Diet. 
+
+-   key: PCEs-ACEs-CBCL
+    title: "Positive Childhood Experiences Support Cognition and Counteract Behavior and Emotion Problems During Early Adolescence."
+    authors: [Nicole E logan, William Lewis-de los Angeles]
+    year: 2025
+    status: published
+    venue: Academic Pediatrics
+    url: https://www.sciencedirect.com/science/article/pii/S1876285925000178?via%3Dihub
+    summary: Examines protetcive effects of PCEs on cognition and mental health depsite the presence of ACEs.
+
+
       
 
-  # --- Menopause Cardiometabolic & Brain Health ---------------------------------------------------------------------
+  # --- Menopause ---------------------------------------------------------------------
 
 -   key: whii-coda-2026
     title: "24-Hour compositional data analysis on women's psychological health during the menopause transition."
@@ -62,9 +103,29 @@ papers:
     venue: Mental Health and Physical Activity
     url: https://www.sciencedirect.com/science/article/pii/S1755296626000207?via%3Dihub
     summary: Examines how physical activity, sedentary behavior, and sleep impact mental health and body composition in menopause.
+    
+-   key: whii-burnout-2025
+    title: "Midlife women’s stress and burnout: associations with health-related quality of life, physical activity, and physical function."
+    authors: [Natalie Sabik, Nicole E Logan, Christie Ward-Ritacco]
+    year: 2025
+    status: published
+    venue: Menopause
+    url: https://journals.lww.com/menopausejournal/abstract/10.1097/gme.0000000000002659~midlife-womens-stress-and-burnout-associations-with
+    summary: Examines how stress and burnout impact health-related quality of life in menopause.
+
+-   key: whii-stress-2025
+    title: "Heightened menopausal symptoms mediate the associations between stress and depressive symptoms among midlife women."
+    authors: [Nicole E Logan, Janis Gaudreau, Bridget Owens, Brietta Oaks, Christie Ward-Ritacco, Natalie Sabik]
+    year: 2025
+    status: published
+    venue: Menopause
+    url: https://journals.lww.com/menopausejournal/abstract/10.1097/gme.0000000000002659~midlife-womens-stress-and-burnout-associations-with
+    summary: This study explored how stress, cortisol levels, menopause symptoms, and depression are linked in midlife women.
+
+
  
 
-  # --- Athlete Health -----------------------------------------------------------------------------
+  # --- Athletes -----------------------------------------------------------------------------
 
 -   key: reds-screening-2026
     title: "From validation to application: a methodological review of relative energy deficiency in sport (REDs) screening."
@@ -84,8 +145,29 @@ papers:
     venue: Translational Journal of the American College of Sports Medicine
     url: https://www.ovid.com/jnls/acsm-tj/fulltext/10.1249/tjx.0000000000000337~staying-the-course-low-energy-availability-risk-and
     summary: This study looked at female college cross-country athletes to see how their energy availability and eating habits changed over a season.
- 
-  # --- Older Adult Brain Health -----------------------------------------------------------------------------
+
+-   key: lea-knowledge-2025
+    title: "Staying the Course - Low Energy Availability Risk and Knowledge Do Not Change in Female Cross-Country Athletes over a Season."
+    authors: [Melissa Lodge, Stephen Cirella, Mark Hartman, Nicole E Logan, Christie Ward-Ritacco]
+    year: 2025
+    status: published
+    venue: Journal of Women’s Sports Medicine
+    url: https://jwomenssportsmed.org/index.php/jwsm/article/view/74
+    summary: Examine associations between LEA knowledge and LEA and ED/DE risk.
+
+-   key: lea-ed-bsi-2025
+    title: "Risk of Low Energy Availability, Disordered Eating, Eating Disorders, and Bone Stress Injuries in United States Female Track and Field."
+    authors: [Melissa Lodge, Stephen Cirella, Mark Hartman, Nicole E Logan, Christie Ward-Ritacco]
+    year: 2025
+    status: published
+    venue: Journal of Exercise and Nutrition
+    url: https://jwomenssportsmed.org/index.php/jwsm/article/view/74
+    summary: This study explored low energy availability and disordered eating risk among United States female track and field athletes and assessed differences in proportions between risk and competition level and bone stress injury risk.
+
+
+
+
+  # --- Older Adults -----------------------------------------------------------------------------
 
 -   key: theracycle-pilot-2024
     title: "Electrophysiological investigation of active-assisted vs recumbent cycling - A pilot study in healthy older adults."
