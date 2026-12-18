@@ -3,7 +3,7 @@ layout: bubbles
 timeline: switch
 
 themes:
-  - name: Childhood and Adolescent Cardiometabolic & Brain Health
+  - name: Childhood-Adolescence
     color: '#0b4f6c'
     papers: 
     - metabolic-risk-2026
@@ -12,18 +12,18 @@ themes:
     - puberty-girls-2026
     - adhd-chapter-2026
     
-  - name: Menopause Cardiometabolic & Brain Health
+  - name: Menopause
     color: '#5f8a3a'
     papers:
     - whii-coda-2026
     
-  - name: Athlete Health
+  - name: Athletes
     color: '#c2563f'
     papers: 
     - reds-screening-2026
     - lea-risk-2026
     
-  - name: Older Adult Brain Health
+  - name: Older Adults
     color: '#E5A93B'
     papers: 
     - theracycle-pilot-2024
