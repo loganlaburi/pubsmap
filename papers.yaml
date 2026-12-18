@@ -6,8 +6,7 @@ intro: "Research on modifiable lifestyle behaviors, cardiometabolic health, and 
 papers:
 
   # --- Childhood and Adolescent Cardiometabolic & Brain Health ---------------------------------------------------------------------------
-
-  - key: metabolic-risk-2026
+-   key: metabolic-risk-2026
     title: "Metabolic Risk and Psychiatric Health during Early Adolescence."
     authors: [Nicole E Logan, William Lewis-de los Angeles]
     year: 2026
@@ -15,8 +14,8 @@ papers:
     venue: Journal of Psychosomatic Research
     url: https://www.sciencedirect.com/science/article/pii/S0022399926005386
     summary: Examines how mental illness predicts cardiometabolic health outcomes in youth.
-
-  - key: abcd-coda-2026
+    
+-   key: abcd-coda-2026
     title: "The 24-Hour Activity Cycle Among Early Adolescent Boys and Girls Examining Cognitive Function and Mental Health."
     authors: [Michelle Lim, William Lewis-de los Angeles, Stuart Fairclough, Nicole E Logan]
     year: 2026
@@ -25,7 +24,7 @@ papers:
     url: https://www.ovid.com/jnls/acsm-tj/fulltext/10.1249/tjx.0000000000000367~the-24-h-activity-cycle-among-early-adolescent-boys-and?ppv_token=5552b612415a258c9905fc1cbda2d5173772bada41d5b0e6d92b09c0904760bf&ppv_token_expiry=1793213244647
     summary: Examines how physical activity, sedentary behavior, and sleep impact brain health in adolescence.
 
-- key: riclpm-2026
+-   key: riclpm-2026
     title: "Bidirectional Associations Between Physical Activity and Internalizing Symptoms in Early Adolescence A Four Wave Cross Lagged Panel Model with Random Intercepts."
     authors: [Nicole E Logan, William Lewis-de los Angeles]
     year: 2026
@@ -34,7 +33,7 @@ papers:
     url: https://journals.sagepub.com/doi/10.1177/09226028261476103
     summary: Examines how physical activity and mental health impact each other during adolescence.
 
-- key: puberty-girls-2026
+-   key: puberty-girls-2026
     title: "Impact of Pubertal Progression on Physical Activity and Sedentary Time in Adolescent Girls."
     authors: [Nicole E Logan, Janis Gaudreau, William Lewis-de los Angeles]
     year: 2026
@@ -43,8 +42,8 @@ papers:
     url: https://journals.humankinetics.com/view/journals/pes/38/3/article-p259.xml
     summary: Examines how physical activity habits in girls change based on pubertal development.
 
-- key: adhd-chapter-2026
-    title: "The Handbook of Physical Activity and Cognitive Neuroscience. Chapter 17 Physical Activity and Cognitive Function in Attention-Deficit Hyperactivity Disorder".
+-   key: adhd-chapter-2026
+    title: "The Handbook of Physical Activity and Cognitive Neuroscience. Chapter 17 Physical Activity and Cognitive Function in Attention-Deficit Hyperactivity Disorder."
     authors: [Stone Hsieh, Nicole E logan]
     year: 2026
     status: published
@@ -55,7 +54,7 @@ papers:
 
   # --- Menopause Cardiometabolic & Brain Health ---------------------------------------------------------------------
 
-  - key: whii-code-2026
+-   key: whii-code-2026
     title: "24-Hour compositional data analysis on women's psychological health during the menopause transition."
     authors: [Nicole E Logan, Michelle Lim, Natalie Sabik, Christie Ward-Ritacco]
     year: 2026
@@ -67,7 +66,7 @@ papers:
 
   # --- Athlete Health -----------------------------------------------------------------------------
 
-  - key: reds-screening-2026
+-   key: reds-screening-2026
     title: "From validation to application: a methodological review of relative energy deficiency in sport (REDs) screening."
     authors: [Melissa Lodge, Zoe Catrambone, Emily Kraus, Stephen Cirella, Nicole E Logan, Christie Ward-Ritacco]
     year: 2026
@@ -77,7 +76,7 @@ papers:
     summary: explore the development and validation of 13 highly cited REDs screening questionnaires used in athletic populations.
 
 
-  - key: lea-risk-2026
+-   key: lea-risk-2026
     title: "Staying the Course - Low Energy Availability Risk and Knowledge Do Not Change in Female Cross-Country Athletes over a Season."
     authors: [Melissa Lodge, Nicole E Logan, Christie Ward-Ritacco]
     year: 2026
@@ -88,7 +87,7 @@ papers:
  
   # --- Older Adult Brain Health -----------------------------------------------------------------------------
 
-  - key: theracycle-pilot-2024
+-   key: theracycle-pilot-2024
     title: "Electrophysiological investigation of active-assisted vs recumbent cycling - A pilot study in healthy older adults."
     authors: [Vanessa Harwood, Nicole E Logan, Alisa Baron, Skye Richards, Raphael Dias, Alex Seng, Emily Jelfs, Christine Clarkin, Christie Ward-Ritacco]
     year: 2024
