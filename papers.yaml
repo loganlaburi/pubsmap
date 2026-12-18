@@ -1,26 +1,7 @@
-# Your papers. Replace this example (a made-up scholar, made-up papers) with your own.
-#
-# name:   your name as it appears in author lists; it is shown in bold on the cards
-# title:  the page heading (optional)
-# intro:  one line under the heading (optional; **word** makes a word bold)
-#
-# Each paper:
-#   key       a short unique id, used in themes.yaml (e.g. placeholder2024nonresponse)
-#   title     the full title (in quotes if it contains a colon)
-#   handle    optional: a short label shown when you point at the dot (for long titles)
-#   authors   a list of names
-#   year      a year, or a word such as "forthcoming"
-#   status    published (filled dot) or working (hollow dot); default published
-#   posted    optional, for a published paper: the year it first came out as a working paper. The
-#             timeline then shows that year too when you point at the paper
-#   venue     the journal or "Working paper"
-#   url       where the paper lives (a PDF, a journal page, SSRN, arXiv ...)
-#   summary   optional: one sentence shown on the card instead of the abstract
-#   abstract  the abstract; its words decide which papers are linked
-#   image     optional: a picture for the card, e.g. images/placeholder2024nonresponse.png
 
-name: Nicole Logan
+name: Nicole E Logan
 title: "Logan Lab Research Map"
+intro: "Research on modifiable lifestyle behaviors, cardiometabolic health, and brain health across the lifespan."
 
 papers:
 
@@ -28,106 +9,81 @@ papers:
 
   - key: 2026metabolicrisk
     title: "Metabolic Risk and Psychiatric Health during Early Adolescence"
-    authors: [Nicole Logan, William Lewis-de los Angeles]
+    authors: [Nicole E Logan, William Lewis-de los Angeles]
     year: 2026
     status: published
     venue: Journal of Psychosomatic Research
     url: https://www.sciencedirect.com/science/article/pii/S0022399926005386
-    abstract: >
-      Objective: Emerging evidence indicates that mental illness and chronic diseases commonly co-occur in adults. Despite rising rates of psychiatric illness and obesity among youth, few studies examine these co-occurring conditions in adolescent populations. We aimed to understand how early metabolic risk is associated with mental illness in adolescents.
-      Methods: A cross-sectional analysis from the fifth wave of the Adolescent Brain Cognitive Development (ABCD) study was conducted in participants (N = 1076, 14.30 ± 0.74 years old, 48.8% F) with complete data for demographics (age, sex, race/ethnicity, family income), mental health diagnoses (anxiety, depression, ADHD, PTSD, OCD), anthropometrics (waist-to-height ratio) and lab measures (blood pressure, resting heart rate, blood samples for HDL cholesterol, total cholesterol, and hemoglobin A1c). For primary analyses, multivariable linear regression models examined the relationship between each mental health diagnosis and total metabolic risk, adjusted for demographics. Secondary analyses examined the relationship between internalizing symptoms and total metabolic risk. Exploratory analyses examined the relationship between mental health diagnosis and individual contributors to metabolic risk.
-      Results: Higher total metabolic risk was significantly associated with diagnoses of anxiety (β = 0.45, 95%, p < 0.001) and depression (β = 0.43, p < 0.001), and weakly associated with ADHD (β = 0.21, p = 0.046). Higher internalizing T-scores were associated with higher total metabolic risk (β = 0.11, p < 0.001). Waist-to-height ratio (β = 0.25, p = 0.007), diastolic blood pressure (β = 0.34, p < 0.001), and heart rate (β = 0.57, p < 0.001) were the metabolic risk variables with the strongest associations with anxiety.
-      Conclusions: Psychiatric disorders characterized by internalizing symptoms (anxiety, depression) were most strongly associated with metabolic risk during early adolescence.
-      
+    summary: Examines how mental illness predicts cardiometabolic health outcomes in youth.
+
   - key: 2026abcdcoda
     title: "The 24-Hour Activity Cycle Among Early Adolescent Boys and Girls: Examining Cognitive Function and Mental Health. "
-    authors: [Michelle Lim, William Lewis-de los Angeles,Stuart Fairclough, Nicole Logan]
+    authors: [Michelle Lim, William Lewis-de los Angeles,Stuart Fairclough, Nicole E Logan]
     year: 2026
     status: published
     venue: Translational Journal of the American College of Sports Medicine
     url: https://www.ovid.com/jnls/acsm-tj/fulltext/10.1249/tjx.0000000000000367~the-24-h-activity-cycle-among-early-adolescent-boys-and?ppv_token=5552b612415a258c9905fc1cbda2d5173772bada41d5b0e6d92b09c0904760bf&ppv_token_expiry=1793213244647
-    abstract: >
-      Introduction: To investigate how 24-h movement behaviors relate to cognition and mental health in a sex-stratified sample of early adolescents.
-      Methods: Cross-sectional data from 10,972 early adolescents (47.57% female; aged 12.03 ± 0.67 yr) from year 2 of the Adolescent Brain Cognitive Development study were analyzed. Assessments included demographics, cognition (NIH Toolbox), and mental health (Child Behavior Checklist); 24-h movement behaviors (time spent in sleep, SB, light physical activity (LPA), and moderate-to-vigorous physical activity (MVPA)) were objectively measured via up to 21 consecutive days of wrist-worn Fitbit accelerometry. Compositional Data Analysis (CoDA) with 95% confidence intervals was used to model predicted changes in cognitive and mental health based on time reallocations between movement behaviors, adjusted for covariates (pubertal status, household income, BMI). Missing cognitive and behavioral data were addressed using multiple imputation, and compositional-specific imputation methods were applied to preserve the integrity of the 24-h movement composition.
-      Results: In our sample, boys spent an average of 286.40 ± 56.60 min in LPA and 24.22 ± 16.58 min in MVPA time per day, while girls spent 301.28 ± 61.93 min in LPA and 10.54 ± 9.08 min in MVPA time per day. CoDA revealed sex-specific associations between 24-h movement behaviors and developmental outcomes. Reallocating 60 min to MVPA predicted better picture sequence performance observed only in adolescent girls (β = 0.92, P = 0.01). In boys, reallocating 60 min to MVPA predicted fewer internalizing (β = –1.61, P < 0.001) and externalizing symptoms (β = –0.47, P = 0.04). In girls, reallocating 60 min to LPA was associated with fewer internalizing symptoms (β = –0.31, P = 0.01), and reallocating 60 min of MVPA was associated with fewer attention problems (β = –0.67, P < 0.001).
-      Conclusions: Increasing daily MVPA for both boys and girls was associated with improved mental health in early adolescence, with additional domain-specific cognitive and mental health benefits emerging from higher MVPA in boys and higher LPA in girls. These sex-specific patterns underscore the importance of considering developmental and behavioral trade-offs when interpreting 24-h movement behavior profiles in early adolescence.
+    summary: Examines how physical activity, sedentary behavior, and sleep impact brain health in adolescence.
 
 - key: 2026riclpm
     title: "Bidirectional Associations Between Physical Activity and Internalizing Symptoms in Early Adolescence: A Four-Wave Cross-Lagged Panel Model with Random Intercepts"
-    authors: [Nicole Logan, William Lewis-de los Angeles]
+    authors: [Nicole E Logan, William Lewis-de los Angeles]
     year: 2026
     status: published
     venue: Restorative Neurology and Neuroscience
     url: https://journals.sagepub.com/doi/10.1177/09226028261476103
-    abstract: >
-      Background: Rates of mental illness in adolescents are increasing at an alarming rate. At the same time, youth participation in physical activity is continually declining. International public health guidelines recommend that children spend at least 60 min/day in moderate-to-vigorous physical activity for optimal development of brain health. This study aimed to disentangle within-person effects of physical activity on mental health symptoms from stable, between-person differences using a four-wave random-intercepts cross-lagged panel model (RI-CLPM).
-      Methods: Data from the longitudinal Adolescent Brain Cognitive Development (ABCD) Study were used to follow pre-adolescent children (N = 6361) across development (10–14.2 years old). Physical activity was measured by youth-report. Internalizing and externalizing mental health behaviors were measured by the parent-reported Child Behavior Checklist. Bidirectional relationships between mental health and physical activity were assessed using RI-CLPM.
-      Results: For internalizing symptoms, cross-lagged (within-person) random effects showed that higher physical activity at year 2 predicted fewer internalizing symptoms at year 3 (β= −0.037 [−0.062 to −0.012]), and from year 3 to year 4 (β = −0.045 [−0.068 to −0.022]). More internalizing symptoms at baseline predicted less physical activity from year 2 to year 3 (β = −0.076 [−0.125 to −0.027]), and from year 3 to year 4 (β = −0.075 [−0.118 to −0.031]). For externalizing symptoms, there were no significant cross-lagged or between-person effects.
-      Conclusion: In this large, multi-wave longitudinal cohort, more physical activity was associated with fewer internalizing symptoms across early adolescent development. Additionally, higher internalizing symptoms were associated with lower physical activity across development. No associations were found with externalizing symptoms. Findings suggest that physical activity may alleviate internalizing symptoms during early adolescence, underscoring the need for promoting adherence to international physical activity guidelines in the complex management of adolescent mental health.
+    summary: Examines how physical activity and mental health impact each other during adolescence.
 
 - key: 2026pubertygirls
     title: "Impact of Pubertal Progression on Physical Activity and Sedentary Time in Adolescent Girls"
-    authors: [Nicole Logan, Janis Gaudreau, William Lewis-de los Angeles]
+    authors: [Nicole E Logan, Janis Gaudreau, William Lewis-de los Angeles]
     year: 2026
     status: published
     venue: Pediatric Exercise Science
     url: https://journals.humankinetics.com/view/journals/pes/38/3/article-p259.xml
-    abstract: >
-      Purpose: Understand how pubertal progression is associated with physical activity behaviors in adolescent girls. Methods: Longitudinal analysis of early adolescent girls (n = 2778, aged 11.9 y) from the Adolescent Brain Cognitive Development study was conducted. Pubertal trajectories were characterized via latent class analysis. Physical activity measures were derived from Fitbit accelerometers at year 2. Multivariate linear regression analyses examined how pubertal progression predicted physical activity patterns. Results: Girls with early puberty showed fewer steps (b = −506, P < .001), and girls with slow pubertal progression had more steps (b = 580, P < .001), compared with those with typical puberty. Girls with early puberty had more sedentary time (b = 17.9, P < .001), and girls who had slow pubertal progression had less sedentary time (b = −18.3, P < .001), compared with girls with typical puberty. Conclusions: Girls who developed puberty early had fewer steps and more time spent in sedentary behaviors. A gradient was observed for both steps and sedentary time, with slow progressors engaging in the most steps and least sedentary time, followed by typical progressors, with early progressors showing the fewest number of steps and longer time spent in sedentary behaviors. Girls who progress through puberty early might benefit from additional resources to stay engaged in PA opportunities.
+    summary: Examines how physical activity habits in girls change based on pubertal development.
 
 - key: 2026adhdchapter
     title: "The Handbook of Physical Activity and Cognitive Neuroscience. Chapter 17: Physical Activity and Cognitive Function in Attention-Deficit Hyperactivity Disorder"
-    authors: [Stone Hsieh, Nicole logan]
+    authors: [Stone Hsieh, Nicole E logan]
     year: 2026
     status: published
     venue: Routledge
     url: https://www.taylorfrancis.com/books/edit/10.4324/9781003625179/handbook-physical-activity-cognitive-neuroscience-liye-zou-fabian-herold-liu-ji-aiguo-chen
-    abstract: >
-      This comprehensive handbook provides an authoritative collection of exercise-cognition research, exploring the historical development, current state, and future implications of the field. Written by international experts, this work unravels the intricate relationship between physical activity and brain function while establishing essential terminologies, definitions, and potential mediators of exercise-induced cognitive changes.
-      This handbook covers foundational background knowledge, research methodologies, and developmental perspectives across diverse populations. It addresses theoretical frameworks and practical considerations for designing, implementing, and analyzing interventions in exercise-cognition research. Coverage includes widely used neuroimaging techniques such as fNIRS, EEG, and fMRI, alongside emerging tools including TMS/TES, pupillometry, saccadic eye movements, PET, and transcranial Doppler ultrasound. This work also examines cutting-edge developments in digital applications, exergames, and the critical impact of sedentary behavior on brain health, providing readers with knowledge to design rigorous experiments and implement evidence-based exercise strategies.
-      This essential resource serves students across multiple disciplines, including health psychology, neuroscience, kinesiology, exercise science, public health, and rehabilitation. The accessible yet comprehensive approach makes it invaluable for researchers, practitioners, and anyone seeking to understand the scientific foundations of physical activity's cognitive benefits.
-
+    summary: Examines how physical activity helps ADHD symptoms and executive function. 
+      
 
   # --- Menopause Cardiometabolic & Brain Health ---------------------------------------------------------------------
 
   - key: 2026whiicoda
     title: "24-Hour compositional data analysis on women's psychological health during the menopause transition"
-    authors: [Nicole Logan, Michelle Lim, Natalie Sabik, Christie Ward-Ritacco]
+    authors: [Nicole E Logan, Michelle Lim, Natalie Sabik, Christie Ward-Ritacco]
     year: 2026
     status: published
     venue: Mental Health and Physical Activity
     url: https://www.sciencedirect.com/science/article/pii/S1755296626000207?via%3Dihub
-    abstract: >
-      Background: Menopause presents a challenging phase for midlife women, with changes in physical activity, sleep, body composition, and psychological symptoms often accompanying the change in menstrual patterns. We used compositional data analysis (CoDA) to investigate how predicted changes in the 24-h activity cycle (24-HAC: sleep, sedentary behaviors, and physical activity) might benefit these challenges for menopausal midlife women.
-      Methods: 112 midlife women (aged 52.85 ± 6.2 years) were assessed for demographics, 24-HAC time-use behaviors obtained by ActiGraph accelerometry, the Pittsburgh Sleep Quality Index, the Menopause-Specific Quality of Life (MENQOL) Questionnaire, the Center for Epidemiologic Studies Depression Scale, the Perceived Stress Scale, and body composition via dual-energy X-ray absorptiometry. CoDA analyzed predicted changes in menopausal and depressive symptoms, stress, and body composition, with 20-min time reallocations of behaviors in the 24-HAC. Estimated response curves were based on significant regressions with isometric log ratio coordinates of time-use composition, adjusted for age, with 95% CI.
-      Results: Significant R2 changes were observed for the psychosocial domain of the MENQOL (adj R2 = 0.063, p = .014), depressive symptoms (adj R2 = 0.088, p = .003), and fat mass (adj R2 = 0.054, p = .027). A predicted 20-min increase in MVPA and sleep, at the expense of LPA and sedentary time, was significantly associated with reduced psychological and depressive symptoms and fat mass, during menopause, with 95% CI.
-      Conclusion: Reducing sedentary time and LPA, and reallocating time toward sleep and MVPA by 20 min a day, could improve psychological health and depressive symptoms.
-
+    summary: Examines how physical activity, sedentary behavior, and sleep impact mental health and body composition in menopause.
  
 
   # --- Athlete Health -----------------------------------------------------------------------------
 
   - key: 2026REDsscreening
     title: "From validation to application: a methodological review of relative energy deficiency in sport (REDs) screening"
-    authors: [Melissa Lodge, Zoe Catrambone, Emily Kraus, Stephen Cirella, Nicole Logan, Christie Ward-Ritacco]
+    authors: [Melissa Lodge, Zoe Catrambone, Emily Kraus, Stephen Cirella, Nicole E Logan, Christie Ward-Ritacco]
     year: 2026
     status: published
     venue: Performance Nutrition
     url: https://link.springer.com/article/10.1186/s44410-026-00020-2?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=oa_20260302&utm_content=10.1186/s44410-026-00020-2
-    abstract: >
-      Relative Energy Deficiency in Sport (REDs), caused by problematic low energy availability (LEA), is associated with a wide range of health and performance consequences. The 2023 International Olympic Committee REDs Clinical Assessment Tool Version 2 (IOC REDs CAT2) was developed using a three-step model, including the use of screening questionnaires. The purpose of this review was to explore the development and validation of 13 highly cited REDs screening questionnaires used in athletic populations. Screening questionnaires or clinical interviews recommended by the IOC for REDs screening were evaluated. All studies were retrieved via PubMed. Psychometric properties were described according to results reported in the original investigation and the Psychometric and Pragmatic Evidence Rating Scale (PAPERS) was used for scoring. Studies reported the following psychometric properties: content validity (n = 13), discriminant validity (n = 9), concurrent validity (n = 7), sensitivity and specificity (n = 6), test-retest reliability and internal consistency (n = 6). Total psychometric and pragmatic scores, according to PAPERS, were generally low and ranged from − 1 to 14 (total range − 9 to 36) and 5 to 18 (total range − 5 to 20), respectively. Validation primarily focused on specific sports and/or geographic regions in young female athletes. The use of validated assessment questionnaires is warranted among individuals at risk for LEA/REDs, despite limitations of available screening questionnaires. Improvements in REDs screening and assessment will allow for earlier diagnosis, treatment, and intervention to mitigate the associated adverse health and performance consequences.
+    summary: explore the development and validation of 13 highly cited REDs screening questionnaires used in athletic populations.
+
 
   - key: 2026LEArisk
     title: "Staying the Course: Low Energy Availability Risk and Knowledge Do Not Change in Female Cross-Country Athletes over a Season"
-    authors: [Melissa Lodge, Nicole Logan, Christie Ward-Ritacco]
+    authors: [Melissa Lodge, Nicole E Logan, Christie Ward-Ritacco]
     year: 2026
     status: published
     venue: Translational Journal of the American College of Sports Medicine
     url: https://www.ovid.com/jnls/acsm-tj/fulltext/10.1249/tjx.0000000000000337~staying-the-course-low-energy-availability-risk-and
-    abstract: >
-      Introduction: Low energy availability (LEA) and disordered eating/eating disorders (DE/ED) are common in female athletes and associated with numerous health and performance consequences. This study assessed changes in LEA factors (i.e., LEA and DE/ED risk, energy intake (EI), macronutrient intake, exercise energy expenditure (EEE), weekly mileage) over a collegiate cross-country season and explored associations between LEA factors and knowledge.
-      Methods: Using an observational longitudinal design, EI and macronutrient intake via dietary records, EEE, and weekly mileage via training logs, the Low Energy Availability in Females Questionnaire, the Female Athlete Screening Tool (FAST), the Eating Disorder Examination Questionnaire, and LEA knowledge were measured preseason and postseason in 15 National Collegiate Athletic Association Division I female cross-country athletes.
-      Results: Proportions of at-risk athletes were not significantly different preseason and postseason (LEA, 26.7% vs 20.0%; DE, 40.0% vs 26.7%; and ED, 20.0%). LEA factors and knowledge did not change, except FAST scores (70.13 ± 15.48 vs 66.40 ± 15.56; P = 0.02) and EEE (660.33 ± 141.99 vs 326.31 ± 230.95 kcal; P < 0.001). ED risk was the only factor correlated with LEA knowledge at either time point.
-      Conclusion: Fueling practices and nutrition knowledge remained stable across a season in female cross-country athletes. Targeted interventions should aim to reduce LEA factors and improve LEA knowledge.
-
+    summary: This study looked at female college cross-country athletes to see how their energy availability and eating habits changed over a season.
+ 
   # --- Older Adult Brain Health -----------------------------------------------------------------------------
