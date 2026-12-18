@@ -3,7 +3,13 @@ layout: bubbles
 timeline: switch
 
 themes:
-  - name: Childhood-Adolescence
+  - name: Childhood
+    color: '#7A4E7B'
+    papers: 
+    - adhd-review-2025
+    - esm-cmi-2025
+
+  - name: Adolescence
     color: '#0b4f6c'
     papers: 
     - metabolic-risk-2026
@@ -11,17 +17,23 @@ themes:
     - riclpm-2026
     - puberty-girls-2026
     - adhd-chapter-2026
+    - PCEs-ACEs-diet
+    - PCEs-ACEs-CBCL
     
   - name: Menopause
     color: '#5f8a3a'
     papers:
     - whii-coda-2026
+    - whii-burnout-2025
+    - whii-stress-2025
     
   - name: Athletes
     color: '#c2563f'
     papers: 
     - reds-screening-2026
     - lea-risk-2026
+    - lea-knowledge-2025
+    - lea-ed-bsi-2025
     
   - name: Older Adults
     color: '#E5A93B'
