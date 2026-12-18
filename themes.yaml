@@ -5,13 +5,13 @@ timeline: switch
 themes:
   - name: Childhood and Adolescent Cardiometabolic & Brain Health
     color: '#0b4f6c'
-    papers: [2026metabolicrisk, 2026abcdcoda, 2026riclpm, 2026pubertygirls, 2026adhdchapter]
+    papers: [metabolic-risk-2026, abcd-coda-2026, riclpm-2026, puberty-girls-2026, adhd-chapter-2026]
   - name: Menopause Cardiometabolic & Brain Health
     color: '#5f8a3a'
-    papers: [2026whiicoda]
+    papers: [whii-coda-2026]
   - name: Athlete Health
     color: '#c2563f'
-    papers: [2026REDsscreening, 2026LEArisk]
+    papers: [reds-screening-2026, lea-risk-2026]
   - name: Older Adult Brain Health
     color: '#E5A93B'
     papers: []
