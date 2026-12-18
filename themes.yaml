@@ -1,18 +1,4 @@
-# Your themes: the groups you see your work in. Name them yourself; every paper in papers.yaml goes
-# into exactly one theme. Two to six themes read best. List related themes next to each other: the
-# map places them in this order around a ring.
-#
-#   name     the theme's name, shown on the map
-#   color    optional; a default color is used if you leave it out
-#   papers   the keys of its papers (from papers.yaml)
-#   also     optional, with layout: overlap only: papers from another theme that belong here too
-#
-# layout: bubbles (the default) draws each theme as its own bubble.
-#         overlap draws two or three themes as overlapping circles. A paper listed under also: of a
-#         second theme sits where the two circles overlap; its home theme (where it is under papers:)
-#         sets its color. See examples/overlap-themes.yaml.
-# timeline: switch (the default): Map and Timeline links swap the two views.
-#           beside: on a wide screen, the map and the timeline sit side by side.
+
 layout: bubbles
 timeline: switch
 
@@ -22,25 +8,13 @@ themes:
     papers: [2026metabolicrisk, 2026abcdcoda, 2026riclpm, 2026pubertygirls, 2026adhdchapter]
   - name: Menopause Cardiometabolic & Brain Health
     color: '#5f8a3a'
-    papers: [2026whiicoda, ]
+    papers: [2026whiicoda]
   - name: Athlete Health
     color: '#c2563f'
     papers: [2026REDsscreening, 2026LEArisk]
   - name: Older Adult Brain Health
-    color: '#c2563f'
+    color: '#E5A93B'
     papers: []
 
              
-
-# Links come from the words papers share. Fix them by hand where the words mislead (all optional).
-#
-# cut: links to leave out, because two papers share words but not a topic
-cut:
-  - [placeholder2018reminders, placeholder2021local]      # both say "local", nothing more
-
-# add: links to add, because two papers belong together though their words differ: [paper, paper, why]
-add:
-  - [placeholder2017panel, placeholder2022validated, measuring turnout in surveys]
-
-# ignore_words: words so common in your field that they say nothing about topic
-ignore_words: [survey, surveys, respondents, effects, people]
+ignore_words: [brain, cognitive, children, youth, exercise, physical activity, cognition]
