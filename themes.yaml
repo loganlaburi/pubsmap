@@ -22,14 +22,7 @@ themes:
     - PCEs-ACEs-diet
     - PCEs-ACEs-CBCL
     - 24hour-movement-behaviors-ADHD
-    
-  - name: Menopause
-    color: '#5f8a3a'
-    papers:
-    - whii-coda-2026
-    - whii-burnout-2025
-    - whii-stress-2025
-    
+
   - name: Athletes
     color: '#c2563f'
     papers: 
@@ -37,6 +30,13 @@ themes:
     - lea-risk-2026
     - lea-knowledge-2025
     - lea-ed-bsi-2025
+    
+  - name: Menopause
+    color: '#5f8a3a'
+    papers:
+    - whii-coda-2026
+    - whii-burnout-2025
+    - whii-stress-2025
     
   - name: Older Adults
     color: '#E5A93B'
