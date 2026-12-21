@@ -24,6 +24,15 @@ papers:
     url: https://journals.lww.com/acsm-esm/fulltext/2025/01000/benefits_of_after_school_sports__a_global_analysis.2.aspx
     summary: When controlling for important demographic factors (age, sex, race/ethnicity, puberty, IQ, and socioeconomic status), children who participated in after-school sports and PA showed better results on several physical, cognitive, and mental health outcomes compared to their peers.
 
+-   key: acute-exercise-brain
+    title: "The complex associations between adiposity, fitness, mental wellbeing and neurocognitive function after exercise. A randomized crossover trial in preadolescent children."
+    authors: [Nicole E Logan, Nicole Occidental, Nejjifer Watrous, Katherine Lloyd, Lauren Raine, Arthur Kramer, Charles Hillman]
+    year: 2024
+    status: published
+    venue: Progress in Brain Research
+    url: https://www.sciencedirect.com/science/chapter/bookseries/abs/pii/S0079612323001152?dgcid=author
+    summary: Adiposity and fat-free fitness measures yield sensitive and differential associations with neurocognitive performance after exercise and after rest interventions for children with normal weight compared to children with obesity.
+
 
   # --- Adolescence ---------------------------------------------------------------------------
 -   key: metabolic-risk-2026
@@ -88,6 +97,16 @@ papers:
     venue: Academic Pediatrics
     url: https://www.sciencedirect.com/science/article/pii/S1876285925000178?via%3Dihub
     summary: Examines protetcive effects of PCEs on cognition and mental health depsite the presence of ACEs.
+
+-   key: 24hour-movement-behaviors-ADHD
+    title: "Linking 24-hour movement behaviour guidelines to core symptoms and school engagement of youth with moderate/severe ADHD."
+    authors: [Jinming Li, Yanxia Chen, Fabian Herold, Nicole E. Logan, Denver Brown, Justin Haegele, Zhihao Zhang, Alyx Taylor, Sima Dastamooz, Markus Geber, Arthur F. Kramer, Neville Owen, Yanping Gao, Liye Zou]
+    year: 2025
+    status: published
+    venue: Journal of Affective Disorders
+    url: https://www.sciencedirect.com/science/article/pii/S0165032724020263?CMX_ID=&SIS_ID=&dgcid=STMJ_219742_AUTH_SERV_PA&utm_acid=271159462&utm_campaign=STMJ_219742_AUTH_SERV_PA&utm_in=DM530597&utm_medium=email&utm_source=AC_#s0010
+    summary: Meeting 24-hour movement behavior guidelines was associated with lower likelihood of ADHD core symptoms and greater likelihood of school engagement..
+
 
 
       
@@ -177,6 +196,13 @@ papers:
     url: https://www.sciencedirect.com/science/chapter/bookseries/abs/pii/S0079612323001280?dgcid=author
     summary: Pilot trial for active-assisted and recumbent acute cycling interventions in helathy older adults and ERP outcomes.
  
-
+-   key: bjsm-passive-exercise
+    title: "Leveraging passive exercise to support brain health."
+    authors: [Benjamin Tari, Matthew Heath, Fabian Herold, Boris Cheval, Flaminia Ronca, Jennifer L Etnier, Joseph T Costello, Nicole E Logan, Megan Cully, Liye Zou]
+    year: 2024
+    status: published
+    venue: British Journal of Sports Medicine
+    url: https://bjsm.bmj.com/content/59/3/143
+    summary: Highlights evidence from studies of acute bouts of passive exercise that could be leveraged to understand whether regular passive exercise could maintain and improve brain health.
 
 
