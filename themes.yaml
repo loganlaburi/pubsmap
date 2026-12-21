@@ -8,6 +8,7 @@ themes:
     papers: 
     - adhd-review-2025
     - esm-cmi-2025
+    - acute-exercise-brain
 
   - name: Adolescence
     color: '#0b4f6c'
@@ -19,6 +20,7 @@ themes:
     - adhd-chapter-2026
     - PCEs-ACEs-diet
     - PCEs-ACEs-CBCL
+    - 24hour-movement-behaviors-ADHD
     
   - name: Menopause
     color: '#5f8a3a'
@@ -39,6 +41,7 @@ themes:
     color: '#E5A93B'
     papers: 
     - theracycle-pilot-2024
+    - bjsm-passive-exercise
   
              
 # ignore_words: [brain, cognitive, children, youth, exercise, physical activity, cognition]
