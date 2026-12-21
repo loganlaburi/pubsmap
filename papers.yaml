@@ -25,13 +25,23 @@ papers:
     summary: When controlling for important demographic factors (age, sex, race/ethnicity, puberty, IQ, and socioeconomic status), children who participated in after-school sports and PA showed better results on several physical, cognitive, and mental health outcomes compared to their peers.
 
 -   key: acute-exercise-brain
-    title: "The complex associations between adiposity, fitness, mental wellbeing and neurocognitive function after exercise. A randomized crossover trial in preadolescent children."
-    authors: [Nicole E Logan, Nicole Occidental, Nejjifer Watrous, Katherine Lloyd, Lauren Raine, Arthur Kramer, Charles Hillman]
+    title: "The complex associations between adiposity, fitness, mental wellbeing and neurocognitive function after exercise - A randomized crossover trial in preadolescent children."
+    authors: [Nicole E Logan, Nicole Occidental, Jennifer Watrous, Katherine Lloyd, Lauren Raine, Arthur Kramer, Charles Hillman]
     year: 2024
     status: published
     venue: Progress in Brain Research
     url: https://www.sciencedirect.com/science/chapter/bookseries/abs/pii/S0079612323001152?dgcid=author
     summary: Adiposity and fat-free fitness measures yield sensitive and differential associations with neurocognitive performance after exercise and after rest interventions for children with normal weight compared to children with obesity.
+
+-   key: frontiers-young-minds
+    title: "Exercise Keeps the Brain Healthy!."
+    authors: [Lauren Raine, Nicole E Logan, Jennifer Watrous, Charles Hillman, Arthur Kramer]
+    year: 2023
+    status: published
+    venue: Frontiers for Young Minds
+    url: https://kids.frontiersin.org/articles/10.3389/frym.2023.1068248
+    summary: Explore research aimed at how being physically fit and participating in physical activities can benefit kids' brain health.
+
 
 
   # --- Adolescence ---------------------------------------------------------------------------
