@@ -41,4 +41,4 @@ themes:
     - theracycle-pilot-2024
   
              
-ignore_words: [brain, cognitive, children, youth, exercise, physical activity, cognition]
+# ignore_words: [brain, cognitive, children, youth, exercise, physical activity, cognition]
