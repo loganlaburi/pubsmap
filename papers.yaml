@@ -42,9 +42,80 @@ papers:
     url: https://kids.frontiersin.org/articles/10.3389/frym.2023.1068248
     summary: Explore research aimed at how being physically fit and participating in physical activities can benefit kids' brain health.
 
+-   key: developing-brain-obesity
+    title: "The Developing Brain - Considering the Multifactorial Effects of Obesity, Physical Activity & Mental Wellbeing in Childhood and Adolescence."
+    authors: [Nicole E Logan, Christie Ward-Ritacco]
+    year: 2022
+    status: published
+    venue: Children
+    url: https://www.mdpi.com/2227-9067/9/12/1802
+    summary: This review addresses the important considerations between physiological health (obesity, aerobic fitness, physical activity), brain health (structure and function), and mental wellbeing symptomology.
+
+-   key: rsfc-adiposity-fitness
+    title: "The Differential Effects of Adiposity and Fitness on Functional Connectivity in Preadolescent Children."
+    authors: [Nicole E Logan, Daniel Westfall, Lauren Raine, Sheeba Anteraper, Laura Chaddock-Keyman, Susan Whitfield-Gabrieli, Arthur Kramer, Charles Hillman]
+    year: 2022
+    status: published
+    venue: Medicine & Science in Sports & Exercise
+    url: https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000002964~the-differential-effects-of-adiposity-and-fitness-on
+    summary: BMI and adiposity are negatively associated with, and fat-free cardiorespiratory fitness is positively associated with, RSFC networks in children.
+
+-   key: nutrients-children
+    title: "Aerobic Fitness, B-Vitamins, and Weight Status Are Related to Selective Attention in Children."
+    authors: [Lauren Raine, Jennifer Watrous, Katherine McDonald, Nicole E Logan, Naiman Khan, Arthur Kramer, Charles Hillman]
+    year: 2021
+    status: published
+    venue: Nutrients
+    url: https://www.mdpi.com/2072-6643/14/1/201
+    summary: Investigated the relationship between specific aspects of nutrition, particularly B-vitamins, and related health factors (e.g., body mass, fitness) on selective attention in children..
+
+-   key: 9mo-PA-intervention-ERP
+    title: "The differential relationship of an afterschool physical activity intervention on brain function and cognition in children with obesity and their normal weight peers."
+    authors: [Nicole E Logan, Lauren Raine, Eric Drollette, Darla Castelli, Naiman Khan, Arthur Kramer, Charles Hillman]
+    year: 2020
+    status: published
+    venue: Pediatric Obesity
+    url: https://pubmed.ncbi.nlm.nih.gov/33249759/
+    summary: A 9-month PA intervention may be particularly beneficial to the cognitive and brain health of children with obesity.
+
+-   key: chronic-PA-review
+    title: "A Review of the Effects of Physical Activity on Cognition and Brain Health across Children and Adolescence."
+    authors: [Charles Hillman, Katherine McDonald, Nicole E Logan]
+    year: 2020
+    status: published
+    venue: Nestlé Nutrition Institute Workshop Series - Building Future Health and Well-Being of Thriving Toddlers and Young Children
+    url: https://pubmed.ncbi.nlm.nih.gov/33161407/
+    summary: By dedicating time to active play, sports, physical education, and other forms of physical activity, children are best positioned to thrive in both the physical and cognitive domains.
+
+-   key: acute-PA-review
+    title: "A Review of Acute Physical Activity Effects on Brain and Cognition in Children."
+    authors: [Charles Hillman, Nicole E Logan, Tatsuya Shigeta]
+    year: 2019
+    status: published
+    venue: Translational Journal of the American College of Sports Medicine
+    url: https://www.ovid.com/jnls/acsm-tj/fulltext/10.1249/tjx.0000000000000101~a-review-of-acute-physical-activity-effects-on-brain-and?casa_token=F5TUwNMSzRYAAAAA%3AZApiGIriywaMVsCaSls7uj5L-bUtlyLjHmXmbtAye3rzj-j9cD9HzGl9TcCrTEQNW9WLTqdYOQpDTooQtzBm4Q
+    summary: The ensuing descriptive review demonstrates the current understanding of the effects of acute PA on childhood brain and cognition and may serve as a basis for understanding PA-induced improvements in academic achievement.
+
+-   key: hydration-cognition
+    title: "Cognitive Assessments in Hydration Research Involving Children - Methods and Considerations."
+    authors: [Daniel Westfall, Nicole E Logan, Naiman Khan, Charles Hillman]
+    year: 2019
+    status: published
+    venue: Annals of Nutrition & Metabolism
+    url: https://karger.com/anm/article/74/Suppl.%203/19/42809/Cognitive-Assessments-in-Hydration-Research
+    summary: Our aim is to create a primer for assessing cognition during hydration research in children. Specifically, we review the definition of cognition and the domains of which it is composed, how cognition has been measured in both field- and laboratory-based assessments, results from neuroimaging methods, and the relationship between hydration and academic achievement in children.
+
+-   key: fitness-ERP
+    title: "A Large-Scale Reanalysis of Childhood Fitness and Inhibitory Control."
+    authors: [Lauren Raine, Shih-chin Kao, Dominika Pindus, Daniel Westfall, Tatsuya Shigeta, Nicole E Logan, Cristina Cadenas-Sanchez, Jane Li, Eric Drollette, Matthew Pontifex, Naiman Khan, Arthur Kramer & Charles Hillman]
+    year: 2018
+    status: published
+    venue: Journal of Cognitive Enhancement
+    url: https://link.springer.com/article/10.1007/s41465-018-0070-7
+    summary: Aerobic fitness may benefit brain and behavioral outcomes during childhood and has public health implications for the role of childhood physical activity on aspects of cognition that underlie scholastic performance and lifelong effective functioning.
 
 
-  # --- Adolescence ---------------------------------------------------------------------------
+# --- Adolescence ---------------------------------------------------------------------------
 -   key: metabolic-risk-2026
     title: "Metabolic Risk and Psychiatric Health during Early Adolescence."
     authors: [Nicole E Logan, William Lewis-de los Angeles]
@@ -192,7 +263,14 @@ papers:
     url: https://jwomenssportsmed.org/index.php/jwsm/article/view/74
     summary: This study explored low energy availability and disordered eating risk among United States female track and field athletes and assessed differences in proportions between risk and competition level and bone stress injury risk.
 
-
+-   key: meta-athletes-cognition
+    title: "Trained athletes and cognitive function: a systematic review and meta-analysis."
+    authors: [Nicole E Logan, Donovan Henry, Charles Hillman, Arthur Kramer]
+    year: 2022
+    status: published
+    venue: International Journal of Sport and Exercise Psychology
+    url: https://www.tandfonline.com/doi/full/10.1080/1612197X.2022.2084764?journalCode=rijs20
+    summary: In this study, we examine, in a quantitative meta-analysis (k = 41), the relationship between athlete experiences and laboratory-based measures of cognitive function in the following domains - attentional allocation, inhibitory control and cognitive flexibility.
 
 
   # --- Older Adults -----------------------------------------------------------------------------
