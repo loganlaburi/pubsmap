@@ -10,6 +10,14 @@ themes:
     - esm-cmi-2025
     - acute-exercise-brain
     - frontiers-young-minds
+    - developing-brain-obesity
+    - rsfc-adiposity-fitness
+    - nutrients-children
+    - 9mo-PA-intervention-ERP
+    - chronic-PA-review
+    - acute-PA-review
+    - hydration-cognition
+    - fitness-ERP
 
   - name: Adolescence
     color: '#0b4f6c'
@@ -30,6 +38,7 @@ themes:
     - lea-risk-2026
     - lea-knowledge-2025
     - lea-ed-bsi-2025
+    - meta-athletes-cognition
     
   - name: Menopause
     color: '#5f8a3a'
