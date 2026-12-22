@@ -10,7 +10,6 @@ themes:
     - esm-cmi-2025
     - acute-exercise-brain
     - frontiers-young-minds
-    - developing-brain-obesity
     - rsfc-adiposity-fitness
     - nutrients-children
     - 9mo-PA-intervention-ERP
@@ -30,6 +29,7 @@ themes:
     - PCEs-ACEs-diet
     - PCEs-ACEs-CBCL
     - 24hour-movement-behaviors-ADHD
+    - developing-brain-obesity
 
   - name: Athletes
     color: '#c2563f'
