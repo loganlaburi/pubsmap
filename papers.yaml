@@ -42,15 +42,6 @@ papers:
     url: https://kids.frontiersin.org/articles/10.3389/frym.2023.1068248
     summary: Explore research aimed at how being physically fit and participating in physical activities can benefit kids' brain health.
 
--   key: developing-brain-obesity
-    title: "The Developing Brain - Considering the Multifactorial Effects of Obesity, Physical Activity & Mental Wellbeing in Childhood and Adolescence."
-    authors: [Nicole E Logan, Christie Ward-Ritacco]
-    year: 2022
-    status: published
-    venue: Children
-    url: https://www.mdpi.com/2227-9067/9/12/1802
-    summary: This review addresses the important considerations between physiological health (obesity, aerobic fitness, physical activity), brain health (structure and function), and mental wellbeing symptomology.
-
 -   key: rsfc-adiposity-fitness
     title: "The Differential Effects of Adiposity and Fitness on Functional Connectivity in Preadolescent Children."
     authors: [Nicole E Logan, Daniel Westfall, Lauren Raine, Sheeba Anteraper, Laura Chaddock-Keyman, Susan Whitfield-Gabrieli, Arthur Kramer, Charles Hillman]
@@ -188,7 +179,14 @@ papers:
     url: https://www.sciencedirect.com/science/article/pii/S0165032724020263?CMX_ID=&SIS_ID=&dgcid=STMJ_219742_AUTH_SERV_PA&utm_acid=271159462&utm_campaign=STMJ_219742_AUTH_SERV_PA&utm_in=DM530597&utm_medium=email&utm_source=AC_#s0010
     summary: Meeting 24-hour movement behavior guidelines was associated with lower likelihood of ADHD core symptoms and greater likelihood of school engagement..
 
-
+-   key: developing-brain-obesity
+    title: "The Developing Brain - Considering the Multifactorial Effects of Obesity, Physical Activity & Mental Wellbeing in Childhood and Adolescence."
+    authors: [Nicole E Logan, Christie Ward-Ritacco]
+    year: 2022
+    status: published
+    venue: Children
+    url: https://www.mdpi.com/2227-9067/9/12/1802
+    summary: This review addresses the important considerations between physiological health (obesity, aerobic fitness, physical activity), brain health (structure and function), and mental wellbeing symptomology.
 
       
 
