@@ -188,7 +188,54 @@ papers:
     url: https://www.mdpi.com/2227-9067/9/12/1802
     summary: This review addresses the important considerations between physiological health (obesity, aerobic fitness, physical activity), brain health (structure and function), and mental wellbeing symptomology.
 
-      
+  # --- Athletes -----------------------------------------------------------------------------
+
+-   key: reds-screening-2026
+    title: "From validation to application: a methodological review of relative energy deficiency in sport (REDs) screening."
+    authors: [Melissa Lodge, Zoe Catrambone, Emily Kraus, Stephen Cirella, Nicole E Logan, Christie Ward-Ritacco]
+    year: 2026
+    status: published
+    venue: Performance Nutrition
+    url: https://link.springer.com/article/10.1186/s44410-026-00020-2?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=oa_20260302&utm_content=10.1186/s44410-026-00020-2
+    summary: explore the development and validation of 13 highly cited REDs screening questionnaires used in athletic populations.
+
+
+-   key: lea-risk-2026
+    title: "Staying the Course - Low Energy Availability Risk and Knowledge Do Not Change in Female Cross-Country Athletes over a Season."
+    authors: [Melissa Lodge, Nicole E Logan, Christie Ward-Ritacco]
+    year: 2026
+    status: published
+    venue: Translational Journal of the American College of Sports Medicine
+    url: https://www.ovid.com/jnls/acsm-tj/fulltext/10.1249/tjx.0000000000000337~staying-the-course-low-energy-availability-risk-and
+    summary: This study looked at female college cross-country athletes to see how their energy availability and eating habits changed over a season.
+
+-   key: lea-knowledge-2025
+    title: "The Association of Low Energy Availability Knowledge and Risk in Female Track and Field Athletes."
+    authors: [Melissa Lodge, Stephen Cirella, Mark Hartman, Nicole E Logan, Christie Ward-Ritacco]
+    year: 2025
+    status: published
+    venue: Journal of Women’s Sports Medicine
+    url: https://jwomenssportsmed.org/index.php/jwsm/article/view/74
+    summary: Examine associations between LEA knowledge and LEA and ED/DE risk.
+
+-   key: lea-ed-bsi-2025
+    title: "Risk of Low Energy Availability, Disordered Eating, Eating Disorders, and Bone Stress Injuries in United States Female Track and Field."
+    authors: [Melissa Lodge, Stephen Cirella, Mark Hartman, Nicole E Logan, Christie Ward-Ritacco]
+    year: 2025
+    status: published
+    venue: Journal of Exercise and Nutrition
+    url: https://jwomenssportsmed.org/index.php/jwsm/article/view/74
+    summary: This study explored low energy availability and disordered eating risk among United States female track and field athletes and assessed differences in proportions between risk and competition level and bone stress injury risk.
+
+-   key: meta-athletes-cognition
+    title: "Trained athletes and cognitive function: a systematic review and meta-analysis."
+    authors: [Nicole E Logan, Donovan Henry, Charles Hillman, Arthur Kramer]
+    year: 2022
+    status: published
+    venue: International Journal of Sport and Exercise Psychology
+    url: https://www.tandfonline.com/doi/full/10.1080/1612197X.2022.2084764?journalCode=rijs20
+    summary: In this study, we examine, in a quantitative meta-analysis (k = 41), the relationship between athlete experiences and laboratory-based measures of cognitive function in the following domains - attentional allocation, inhibitory control and cognitive flexibility.
+
 
   # --- Menopause ---------------------------------------------------------------------
 
@@ -218,57 +265,6 @@ papers:
     venue: Menopause
     url: https://journals.lww.com/menopausejournal/abstract/10.1097/gme.0000000000002659~midlife-womens-stress-and-burnout-associations-with
     summary: This study explored how stress, cortisol levels, menopause symptoms, and depression are linked in midlife women.
-
-
- 
-
-  # --- Athletes -----------------------------------------------------------------------------
-
--   key: reds-screening-2026
-    title: "From validation to application: a methodological review of relative energy deficiency in sport (REDs) screening."
-    authors: [Melissa Lodge, Zoe Catrambone, Emily Kraus, Stephen Cirella, Nicole E Logan, Christie Ward-Ritacco]
-    year: 2026
-    status: published
-    venue: Performance Nutrition
-    url: https://link.springer.com/article/10.1186/s44410-026-00020-2?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=oa_20260302&utm_content=10.1186/s44410-026-00020-2
-    summary: explore the development and validation of 13 highly cited REDs screening questionnaires used in athletic populations.
-
-
--   key: lea-risk-2026
-    title: "Staying the Course - Low Energy Availability Risk and Knowledge Do Not Change in Female Cross-Country Athletes over a Season."
-    authors: [Melissa Lodge, Nicole E Logan, Christie Ward-Ritacco]
-    year: 2026
-    status: published
-    venue: Translational Journal of the American College of Sports Medicine
-    url: https://www.ovid.com/jnls/acsm-tj/fulltext/10.1249/tjx.0000000000000337~staying-the-course-low-energy-availability-risk-and
-    summary: This study looked at female college cross-country athletes to see how their energy availability and eating habits changed over a season.
-
--   key: lea-knowledge-2025
-    title: "Staying the Course - Low Energy Availability Risk and Knowledge Do Not Change in Female Cross-Country Athletes over a Season."
-    authors: [Melissa Lodge, Stephen Cirella, Mark Hartman, Nicole E Logan, Christie Ward-Ritacco]
-    year: 2025
-    status: published
-    venue: Journal of Women’s Sports Medicine
-    url: https://jwomenssportsmed.org/index.php/jwsm/article/view/74
-    summary: Examine associations between LEA knowledge and LEA and ED/DE risk.
-
--   key: lea-ed-bsi-2025
-    title: "Risk of Low Energy Availability, Disordered Eating, Eating Disorders, and Bone Stress Injuries in United States Female Track and Field."
-    authors: [Melissa Lodge, Stephen Cirella, Mark Hartman, Nicole E Logan, Christie Ward-Ritacco]
-    year: 2025
-    status: published
-    venue: Journal of Exercise and Nutrition
-    url: https://jwomenssportsmed.org/index.php/jwsm/article/view/74
-    summary: This study explored low energy availability and disordered eating risk among United States female track and field athletes and assessed differences in proportions between risk and competition level and bone stress injury risk.
-
--   key: meta-athletes-cognition
-    title: "Trained athletes and cognitive function: a systematic review and meta-analysis."
-    authors: [Nicole E Logan, Donovan Henry, Charles Hillman, Arthur Kramer]
-    year: 2022
-    status: published
-    venue: International Journal of Sport and Exercise Psychology
-    url: https://www.tandfonline.com/doi/full/10.1080/1612197X.2022.2084764?journalCode=rijs20
-    summary: In this study, we examine, in a quantitative meta-analysis (k = 41), the relationship between athlete experiences and laboratory-based measures of cognitive function in the following domains - attentional allocation, inhibitory control and cognitive flexibility.
 
 
   # --- Older Adults -----------------------------------------------------------------------------
